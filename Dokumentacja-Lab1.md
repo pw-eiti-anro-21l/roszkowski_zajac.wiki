@@ -28,7 +28,7 @@ Zolwiem sterujemy za pomoca 4 klawiszy:
 
 3. Do wlaczenia turtle_sima trzeba teraz wpisac 2 komendy do zainicjowala 'launchera':
 
-'. install/setup.bash`
+`. install/setup.bash`
 
 `ros2 launch changed_keys_anrolab1 change_launch.py`
 
