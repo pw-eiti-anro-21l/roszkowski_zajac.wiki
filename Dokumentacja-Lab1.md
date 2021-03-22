@@ -34,7 +34,7 @@ Zolwiem sterujemy za pomoca 4 klawiszy:
 
 Po kliknieciu na nowo powstaly terminal jestesmy w stanie sterowac zolwiem:
 
-[[images/Screenshot from 2021-03-22 09-54-06.png]]
+[[Screenshot from 2021-03-22 12-48-52.png]]
 
 
 Struktura:
