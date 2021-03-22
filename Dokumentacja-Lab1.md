@@ -16,7 +16,7 @@ Jest to Launchfile uruchamiajamiajacy wezel 'turtlesim_node' oraz 'control'.
 
 Zolwiem sterujemy za pomoca 4 klawiszy: 
 * **u** -jazda w przod 
-* **n** -jazda w tyl
+* **i** -jazda w tyl
 * **j** -skrecanie w prawo
 * **h** -skrecanie w lewo
 
