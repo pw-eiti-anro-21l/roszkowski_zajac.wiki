@@ -23,10 +23,12 @@ Zolwiem sterujemy za pomoca 4 klawiszy:
 1. Nalezy pobrac 'change_keys_anrolab1' i umiescic je w lokalizacji dev_ws/src
 
 2. W katalogu skonfigurowac srodowisko komenda:
+
 `colcon build --packages-select changed_keys_anrolab1`
 
 3. Do wlaczenia turtle_sima trzeba teraz wpisac 2 komendy do zainicjowala 'launchera':
-`. install/setup.bash`
+
+'. install/setup.bash`
 
 `ros2 launch changed_keys_anrolab1 change_launch.py`
 
