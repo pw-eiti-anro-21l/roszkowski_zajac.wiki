@@ -1,7 +1,7 @@
 ## Ustawienie Manipulatora
 Na podstawie tablicy DH(Macierz_MD-G.json) podawanej w ustalonej przez nas konwencji, tj. w listach z parametrami fizyki linków w formacie .json, plik 'dh_to_rpy.py' tworzy plik urdf w formacie .yaml ze wszystkimi parametrami gotowymi do prezentacji robota. Przy liczeninu parametrów 'xyz' oraz 'rpy' dla każdego z jointów, program zapisuje także paramtry 'length' i 'xyz' dla każdego z linków.
 
-Korzystając z 'xacro', w pliku **'robot_arm.urdf.xacro.xml' **ustawiamy pozycje manipulatora pobierając ją z .yaml. W podanym wcześniej pliku ustawiamy stawy jako 'fixed', wiec jest to statyczna reprezentacja naszego manipulatora. 
+Korzystając z 'xacro', w pliku **'robot_arm.urdf.xacro.xml'** ustawiamy pozycje manipulatora pobierając ją z .yaml. W podanym wcześniej pliku ustawiamy stawy jako 'fixed', wiec jest to statyczna reprezentacja naszego manipulatora. 
 
 W pliku urdf możemy ustawić następujące wartości dla:
 
