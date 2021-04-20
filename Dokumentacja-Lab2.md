@@ -23,7 +23,7 @@ Stawow:
 * oś obrotu
 * parametry ograniczeń
 
-![](images/Screenshot from 2021-04-20 09-40-05.png)
+[[images/Screenshot from 2021-04-20 09-40-05.png]]
 
 ## Stawy ruchome:
 W pliku 'robot_arm_move.urdf.xacro.xml' pierwsze trzy stawy (base-link1, link1-link2, link2-link3) ruszaja sie dzieki zastosowaniu 'revolute' zamiast 'fixed', wybraniu osi obrotu np.'<axis xyz="1 0 0" />' oraz limitow ruchu stawu np.'<limit lower="-2.10" upper="2.10" effort="10" velocity="10"/>'.
@@ -42,10 +42,10 @@ A nastepnie wczytac nasz system polaczen:
 **Dla stawow nieruchomych program wlaczamy komenda:**
 * ros2 launch anro2 demo.launch.py
 
-![](images/Screenshot from 2021-04-20 09-37-35.png)
+[[images/Screenshot from 2021-04-20 09-37-35.png]]
 
 **Dla stawow nieruchomych trzeba wlaczyc 2 rownolegle okna terminalu:**
 * ros2 launch anro2 rviz.launch.py
 * ros2 launch anro2 demo_move.launch.py
 
-![](![](images/Screenshot from 2021-04-20 09-39-24.png))
+[[images/Screenshot from 2021-04-20 09-39-24.png]]
