@@ -31,6 +31,7 @@ Do ruszania stawami przydaje nam sie rozszerzenie joint_state_publisher_gui, kto
 
 ## Uruchomienie programu
 Przed uruchomieniem symulatora trzeba przygotowac srodowisko:
+* pip3 install transformations
 * sudo apt install ros-foxy-xacro
 * sudo apt install ros-foxy-joint-state-publisher
 * sudo apt install ros-foxy-joint-state-publisher-gui
