@@ -1,5 +1,3 @@
-
-
 ## Ustawienie Manipulatora
 Na podstawie tablicy DH(Macierz_MD-G.json) podawanej w ustalonej przez nas konwencji, tj. w listachz parametrami fizyki linków w formacie .json, plik 'dh_to_rpy.py' tworzy plik urdf w formacie .yaml ze wszystkimi parametrami gotowymi do prezentacji robota. Przy liczeninu parametrów 'xyz' oraz 'rpy' dla każdego z jointów, program zapisuje także paramtry 'length' i 'xyz' dla każdego z linków.
 
@@ -42,7 +40,10 @@ A nastepnie wczytac nasz system polaczen:
 **Dla stawow nieruchomych program wlaczamy komenda:**
 * ros2 launch anro2 demo.launch.py
 
+![](Screenshot from 2021-04-20 09-37-35.png)
+
 **Dla stawow nieruchomych trzeba wlaczyc 2 rownolegle okna terminalu:**
 * ros2 launch anro2 rviz.launch.py
 * ros2 launch anro2 demo_move.launch.py
 
+![](![](Screenshot from 2021-04-20 09-39-24.png))
