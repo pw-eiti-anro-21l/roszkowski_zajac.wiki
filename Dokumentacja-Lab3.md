@@ -55,6 +55,7 @@ Przed uruchomieniem symulatora trzeba przygotować środowisko:
 ***
 
 ## Wizualizacja
+Aby ułatwić rozróżnienie osi wyznaczonych przez nowe pliki, zostały one pogrubione i nieznacznie przesunięte
 * `nonkdl_dkin.py`:
 
 ![rviz_nonkdl](https://user-images.githubusercontent.com/53496279/116017577-47580280-a640-11eb-833f-298320be370a.png)
