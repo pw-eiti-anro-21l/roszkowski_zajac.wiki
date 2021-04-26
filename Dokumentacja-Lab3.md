@@ -43,14 +43,13 @@ Przed uruchomieniem symulatora trzeba przygotować środowisko:
 ![rqt_nonkdl](https://user-images.githubusercontent.com/53496279/116017491-02cc6700-a640-11eb-86c4-fdd4aff3dcd6.png)
 
 
-
 * `kdl_dkin.py`:
 
-// zdj grafu z kdl
+![rqt_kdl](https://user-images.githubusercontent.com/53496279/116019085-b7b45300-a643-11eb-8691-814242f602b5.png)
 
 * `nonkdl_dkin.py` i `kdl_dkin.py` jednocześnie:
 
-// zdj puszczone jednocześnie
+![rqt_nonkdl_kdl](https://user-images.githubusercontent.com/53496279/116019127-cc90e680-a643-11eb-81ef-b265971b3cfd.png)
 
 ***
 
