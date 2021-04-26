@@ -30,31 +30,41 @@ Przed uruchomieniem symulatora trzeba przygotować środowisko:
 
 ### W celu uruchomienia węzłów publikujących pozycję końcówki:
 (w oddzielnych terminalach)
-* bez kdl: `ros2 run anro3 nonkdl`
-* z kdl: `ros2 run anro3 kul`
+* bez kdl:
+`ros2 run anro3 nonkdl`
+* z kdl: 
+`ros2 run anro3 kul`
 
 ***
 
 ## Grafy węzłów
 * `nonkdl_dkin.py`:
-// zdj grafu z nonkdl
+
+![rqt_nonkdl](https://user-images.githubusercontent.com/53496279/116017491-02cc6700-a640-11eb-86c4-fdd4aff3dcd6.png)
+
+
 
 * `kdl_dkin.py`:
+
 // zdj grafu z kdl
 
 * `nonkdl_dkin.py` i `kdl_dkin.py` jednocześnie:
+
 // zdj puszczone jednocześnie
 
 ***
 
 ## Wizualizacja
 * `nonkdl_dkin.py`:
-// zdj grafu z nonkdl
+
+![rviz_nonkdl](https://user-images.githubusercontent.com/53496279/116017577-47580280-a640-11eb-833f-298320be370a.png)
 
 * `kdl_dkin.py`:
+
 // zdj grafu z kdl
 
 * `nonkdl_dkin.py` i `kdl_dkin.py` jednocześnie:
+
 // zdj puszczone jednocześnie
 
 
