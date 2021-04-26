@@ -1,7 +1,7 @@
 Na potrzeby laboratorium 3 tworzyliśmy nowy pakiet **`anro3`** na podstawie pakietu z laboratorium 2 i rozszerzyliśmy go.
 
 ## Nowe pliki
-Utworzone zostały dwa nowe pliki- `nonkdl_dkin.py` oraz `kul_dkin.py` 
+Utworzone zostały dwa nowe pliki- `nonkdl_dkin.py` oraz `kdl_dkin.py` 
 
 ### nonkdl_dkin.py
 * węzeł rozwiązujący prostą kinematykę manipulatora metodą analityczną (bez użycia KDL)
@@ -33,7 +33,7 @@ Przed uruchomieniem symulatora trzeba przygotować środowisko:
 * bez kdl:
 `ros2 run anro3 nonkdl`
 * z kdl: 
-`ros2 run anro3 kul`
+`ros2 run anro3 kdl`
 
 ***
 
