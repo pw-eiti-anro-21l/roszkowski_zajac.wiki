@@ -44,7 +44,7 @@ A następnie wczytać nasz system połączeń:
 
 [[images/Screenshot from 2021-04-20 09-37-35.png]]
 
-**Dla stawów nieruchomych należy włączyć 2 równoległe okna terminalu:**
+**Dla stawów ruchomych należy włączyć 2 równoległe okna terminalu:**
 * `ros2 launch anro2 rviz.launch.py`
 * `ros2 launch anro2 demo_move.launch.py`
 
