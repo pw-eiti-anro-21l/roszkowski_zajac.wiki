@@ -2,8 +2,8 @@
 Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń stawów (część 1) oraz na podstawie zadanej pozycji w przestrzeni kartezjańskiej (część 2).
 ## Instrukcja obsługi
 Na początku konfigurujemy środowisko komendami:
-* `colcon build --symink-install --packages-select anro4_interface`
-* `colcon build --symink-install --packages-select anro4`
+* `colcon build --symlink-install --packages-select anro4_interface`
+* `colcon build --symlink-install --packages-select anro4`
 oraz w każdym oknie terminalu używamy komendy:
 * `. install/setup.bash`
 Aby włączyć Rviz'a używamy komendy:
