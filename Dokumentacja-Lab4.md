@@ -99,3 +99,9 @@ Bardziej złożoną interpolacją jest interpolacja trapezowa - wpływaliśmy w 
 3. Prędkość malała liniowo przez ostatnie 20% ruchu
 
 Ruch robota przy interpolacji trapezowej jes płynniejszy i nie występuje w nim 'szarpnięcie'.
+
+jint
+![jint](https://user-images.githubusercontent.com/53496279/117657344-be8daa80-b199-11eb-849c-a06e7d731d9a.png)
+
+oint
+![oint](https://user-images.githubusercontent.com/53496279/117657430-d36a3e00-b199-11eb-88e9-1be05b9dd29b.png)
