@@ -2,29 +2,35 @@
 Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń stawów (część 1) oraz na podstawie zadanej pozycji w przestrzeni kartezjańskiej (część 2).
 ## Instrukcja obsługi
 Na początku konfigurujemy środowisko komendami:
-* colcon build --symink-install --packages-select anro4_interface
-* colcon build --symink-install --packages-select anro4
+* `colcon build --symink-install --packages-select anro4_interface`
+* `colcon build --symink-install --packages-select anro4`
 oraz w każdym oknie terminalu używamy komendy:
-* . install/setup.bash
+* `. install/setup.bash`
 Aby włączyć Rviz'a używamy komendy:
-* ros2 launch anro4 anro4.launch.py
+* `ros2 launch anro4 anro4.launch.py`
 
 **Część Pierwsza**
 Program uruchamiamy w terminale przy użyciu komendy:
-* ros2 launch anro4 jint.launch.py 
+* `ros2 launch anro4 jint.launch.py `
 Włączamy tym samym plik launch, którym uruchamiany jest węzeł jint oraz model robota, robot_state_publisher oraz joint_state_publisher. Następnie   uruchamiamy węzeł klienta, który wysyła żądania do serwera jint komendą:
-* ros2 run anro4 interpolation_client 'a b c t m', gdzie:
+* `ros2 run anro4 interpolation_client 'a b c t m'`, gdzie:
 > * a - kąt pierwszego stawu
 > * b - kąt drugiego stawu
 > * c - kąt trzeciego stawu
 > * t - czas interpolacji
 > * m - metoda interpolacji: 'linear' albo 'trapezoid'
 
+Wartości a b c objęte są limitami:
+> * a od -6.28 do 6.28
+> * b od -2.10 do 2.10
+> * c od -1.43 do 4.39
+Jeśli podana wartość wykroczy poza te limity, ustawiona zostanie wartość najbliższego jej limitu.
+
 **Część Druga**
 Program uruchamiamy w terminale przy użyciu komendy:
-* ros2 launch zadanie4 oint.launch.py
+* `ros2 launch zadanie4 oint.launch.py`
 Włączamy tym samym plik launch, którym uruchamiany jest węzeł oint oraz rviz bez modelu robota, robot_state_publisher oraz joint_state_publisher. Następnie   uruchamiamy węzeł klienta, który wysyła żądania do serwera oint komendą:
-* ros2 run anro4 op_client 'x y z r p ya t m v', gdzie:
+* `ros2 run anro4 op_client 'x y z r p ya t m v'`, gdzie:
 > * x - wartość x położenia
 > * y - wartość y położenia
 > * z - wartość z położenia
