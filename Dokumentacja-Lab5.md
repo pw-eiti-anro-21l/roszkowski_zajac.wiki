@@ -5,7 +5,8 @@ Celem projektu było wyznaczenie położenia stawów manipulatora pozwalającego
 Na początku konfigurujemy środowisko komendami:
 * `colcon build --symlink-install --packages-select anro5_interface`
 * `colcon build --symlink-install --packages-select anro5`
-oraz w każdym oknie terminalu używamy komendy:
+
+W każdym nowootwartym oknie terminalu używamy komendy:
 * `. install/setup.bash`
 
 Aby włączyć Rviz'a używamy komendy:
