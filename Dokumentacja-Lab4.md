@@ -5,7 +5,7 @@ Na początku konfigurujemy środowisko komendami:
 * `colcon build --symlink-install --packages-select anro4_interface`
 * `colcon build --symlink-install --packages-select anro4`
 
-W każdym oknie terminalu używamy komendy:
+W każdym nowootwartym oknie terminalu używamy komendy:
 * `. install/setup.bash`
 
 Aby włączyć Rviz'a używamy komendy:
