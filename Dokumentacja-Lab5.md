@@ -7,6 +7,7 @@ Na początku konfigurujemy środowisko komendami:
 * `colcon build --symlink-install --packages-select anro5`
 oraz w każdym oknie terminalu używamy komendy:
 * `. install/setup.bash`
+
 Aby włączyć Rviz'a używamy komendy:
 * `ros2 launch anro5 anro5.launch.py`
 
