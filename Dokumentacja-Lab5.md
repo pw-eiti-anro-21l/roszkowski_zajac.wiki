@@ -14,9 +14,14 @@ Aby włączyć Rviz'a używamy komendy:
 W kolejnym oknie terminalu uruchamiamy węzeł ikin rozwiązujący kinematykę odwrotną oraz service oint:
 * `ros2 launch anro5 oint.launch.py`
 
+Po uruchomieniu tej komendy można włączyć wyświetlanie się markera wyznaczającego drogę pokonaną przez końcówkę manipulatora. W oknie Rviz, należy kliknąć na przycisk _Add_ w lewym dolnym rogu, a następnie przejść do zakładki _By topic_, a z niej wybrać _MarkerArray_ 
+
+
 W ostatnim oknie terminalu zadajemy z węzła ocmd ruch końcówki po prostokącie lub elipsie
 * `ros2 run anro5 oint_client a b t m`, gdzie:
 > * a - bok prostokąta / półoś elipsy
 > * b - bok prostokąta / półoś elipsy
 > * t - czas interpolacji
 > * m - kształt do narysowania: 'rectangle' albo 'ellipse'
+
+
