@@ -4,7 +4,8 @@ Celem projektu była interpolacja ruchu robota na podstawie zadanych położeń 
 Na początku konfigurujemy środowisko komendami:
 * `colcon build --symlink-install --packages-select anro4_interface`
 * `colcon build --symlink-install --packages-select anro4`
-oraz w każdym oknie terminalu używamy komendy:
+
+W każdym oknie terminalu używamy komendy:
 * `. install/setup.bash`
 Aby włączyć Rviz'a używamy komendy:
 * `ros2 launch anro4 anro4.launch.py`
