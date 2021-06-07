@@ -25,4 +25,12 @@ W ostatnim oknie terminalu zadajemy z węzła ocmd ruch końcówki po prostokąc
 > * t - czas interpolacji
 > * m - kształt do narysowania: 'rectangle' albo 'ellipse'
 
+## Ruch po prostokącie
+Wymiary prostokąta podane w konsoli to dwie liczby typu float: a i b.
+Końcówka manipulatora porusza się po osiach x i z oddalając się od pozycji początkowej o +/-a lub +/-b.
+
+## Ruch po elipsie
+Do zadania pozycji końcówki wykorzystane zostały równania elipsy:
+> * pos_x = current_position[1] + a*cos(2*pi*step/steps)
+> * pos_z = current_position[2] + b*sin(2*pi*step/steps)
 
