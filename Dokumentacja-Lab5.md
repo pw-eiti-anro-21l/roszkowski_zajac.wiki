@@ -1,5 +1,5 @@
 ## Cel projektu
-Celem projektu było wyznaczenie położenia stawów manipulatora pozwalającego na osiągnięcie danej pozycji przez jego końcówkę.
+Celem projektu było wyznaczenie położenia stawów manipulatora pozwalającego na osiągnięcie danej pozycji przez jego końcówkę. Wynikiem jest możliwość rysowania końcówką manipulatora kształtu (prostokąta lub elipsy) o wymiarach podanych w konsoli.
 
 ## Instrukcja obsługi
 Na początku konfigurujemy środowisko komendami:
