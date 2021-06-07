@@ -7,6 +7,7 @@ Na początku konfigurujemy środowisko komendami:
 
 W każdym oknie terminalu używamy komendy:
 * `. install/setup.bash`
+
 Aby włączyć Rviz'a używamy komendy:
 * `ros2 launch anro4 anro4.launch.py`
 
